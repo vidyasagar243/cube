@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTG Perfumes</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">GTG</a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#fragrances">Fragrances</a>
+        <a href="#about">About Us</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-btn" type="button" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M10.5 18C14.6421 18 18 14.6421 18 10.5C18 6.35786 14.6421 3 10.5 3C6.35786 3 3 6.35786 3 10.5C3 14.6421 6.35786 18 10.5 18Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <a class="shop-now" href="#products">Shop Now</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Hero section">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-badge" role="note">
+          Updated the distribution in the world
+        </div>
+        <h1 class="hero-title">Live your best life.</h1>
+
+        <div class="hero-metrics" aria-label="Hero metrics">
+          <div class="metric">
+            <div class="metric-value">10x</div>
+            <div class="metric-label">power</div>
+          </div>
+          <div class="metric">
+            <div class="metric-value">9</div>
+            <div class="metric-label">ingredients</div>
+          </div>
+          <div class="metric">
+            <div class="metric-value">20K+</div>
+            <div class="metric-label">happy customers</div>
+          </div>
+        </div>
+
+        <a class="hero-cta" href="#products">Shop Now</a>
+      </div>
+      <img class="hero-bottle" src="assets/product-1.svg" alt="Perfume bottle" loading="eager" />
+    </section>
+
+    <section class="product-section container" id="products" aria-label="Products section">
+      <div class="product-grid">
+        <div class="gallery" aria-label="Product gallery">
+          <div class="gallery-main">
+            <button class="gallery-arrow left" id="prevSlide" aria-label="Previous image" type="button">
+              <span aria-hidden="true">&#10094;</span>
+            </button>
+            <img id="mainImage" src="assets/product-1.svg" alt="GTG Perfume main" loading="eager" />
+            <button class="gallery-arrow right" id="nextSlide" aria-label="Next image" type="button">
+              <span aria-hidden="true">&#10095;</span>
+            </button>
+          </div>
+
+          <div class="gallery-dots" id="galleryDots" role="tablist" aria-label="Image pagination"></div>
+          <div class="gallery-thumbs" id="galleryThumbs" aria-label="Thumbnails"></div>
+        </div>
+
+        <div class="product-info" id="fragrances">
+          <div class="product-head">
+            <div class="product-title-wrap">
+              <h2>GTG Perfumes</h2>
+              <span class="most-popular">Most Popular</span>
+            </div>
+            <p class="product-desc">
+              Experience the 1% of scent to discover our signature scents designed to evolve your everyday.
+            </p>
+          </div>
+
+          <div class="price-row" aria-label="Pricing">
+            <span class="price">$99.99</span>
+            <span class="strike">$1146</span>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="option-block">
+            <div class="option-title">Choose a fragrance</div>
+            <div class="swatch-row" role="radiogroup" aria-label="Fragrance options">
+              <label class="swatch">
+                <input type="radio" name="fragrance" value="ocean-mist" checked />
+                <span class="swatch-label">Original</span>
+                <img class="swatch-img" src="assets/product-1.svg" alt="Ocean Mist" loading="lazy" />
+              </label>
+              <label class="swatch">
+                <input type="radio" name="fragrance" value="amber-night" />
+                <span class="swatch-label">Gio</span>
+                <img class="swatch-img" src="assets/product-2.svg" alt="Amber Night" loading="lazy" />
+              </label>
+              <label class="swatch">
+                <input type="radio" name="fragrance" value="citrus-bloom" />
+                <span class="swatch-label">Rose</span>
+                <img class="swatch-img" src="assets/product-3.svg" alt="Citrus Bloom" loading="lazy" />
+              </label>
+            </div>
+          </div>
+
+          <div class="option-block">
+            <div class="option-title">Purchase type</div>
+            <div class="purchase-row" role="radiogroup" aria-label="Purchase options">
+              <label class="purchase-radio">
+                <input type="radio" name="purchase" value="single" checked />
+                <span>Single Subscription</span>
+              </label>
+              <label class="purchase-radio">
+                <input type="radio" name="purchase" value="double" />
+                <span>Double Subscription</span>
+              </label>
+              <label class="purchase-radio">
+                <input type="radio" name="purchase" value="one-time" />
+                <span>One Time Purchase</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="plans">
+            <div class="subscription-card" id="singlePlan">
+              <div class="subscription-head">
+                <h3>Single Subscription</h3>
+                <span class="plan-pill">Every 30 Days</span>
+              </div>
+
+              <div class="plan-body" id="singlePlanBody">
+                <div class="plan-subtitle">Choose a fragrance</div>
+                <div class="plan-fragrance-grid" data-fragrance-picker="single">
+                  <button class="plan-fragrance-btn" type="button" data-value="ocean-mist" aria-label="Original">
+                    <img class="plan-fragrance-img" src="assets/product-1.svg" alt="Original bottle" loading="lazy" />
+                    <span class="plan-fragrance-name">Original</span>
+                  </button>
+                  <button class="plan-fragrance-btn" type="button" data-value="amber-night" aria-label="Lily">
+                    <img class="plan-fragrance-img" src="assets/product-2.svg" alt="Lily bottle" loading="lazy" />
+                    <span class="plan-fragrance-name">Lily</span>
+                  </button>
+                  <button class="plan-fragrance-btn" type="button" data-value="citrus-bloom" aria-label="Rose">
+                    <img class="plan-fragrance-img" src="assets/product-3.svg" alt="Rose bottle" loading="lazy" />
+                    <span class="plan-fragrance-name">Rose</span>
+                  </button>
+                </div>
+
+                <div class="included-title">What's Included</div>
+                <div class="included-grid">
+                  <div class="included-card">
+                    <div class="included-label">Every 30 Days</div>
+                    <img class="included-img" data-included-for="every-30" src="assets/product-1.svg" alt="" loading="lazy" />
+                  </div>
+                  <div class="included-card">
+                    <div class="included-label">One Time (Free)</div>
+                    <img class="included-img" data-included-for="free" src="assets/product-1.svg" alt="" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="subscription-card" id="doublePlan">
+              <div class="subscription-head">
+                <h3>Double Subscription</h3>
+                <span class="plan-pill">Every 30 Days</span>
+              </div>
+
+              <div class="plan-body" id="doublePlanBody">
+                <div class="plan-subtitle">Choose Fragrance 1</div>
+                <div class="plan-fragrance-grid" data-fragrance-picker="double-1">
+                  <button class="plan-fragrance-btn" type="button" data-value="ocean-mist" aria-label="Original (1)">
+                    <img class="plan-fragrance-img" src="assets/product-1.svg" alt="Original bottle" loading="lazy" />
+                    <span class="plan-fragrance-name">Original</span>
+                  </button>
+                  <button class="plan-fragrance-btn" type="button" data-value="amber-night" aria-label="Lily (1)">
+                    <img class="plan-fragrance-img" src="assets/product-2.svg" alt="Lily bottle" loading="lazy" />
+                    <span class="plan-fragrance-name">Lily</span>
+                  </button>
+                  <button class="plan-fragrance-btn" type="button" data-value="citrus-bloom" aria-label="Rose (1)">
+                    <img class="plan-fragrance-img" src="assets/product-3.svg" alt="Rose bottle" loading="lazy" />
+                    <span class="plan-fragrance-name">Rose</span>
+                  </button>
+                </div>
+
+                <div class="plan-subtitle" style="margin-top: 0.7rem;">Choose Fragrance 2</div>
+                <div class="plan-fragrance-grid" data-fragrance-picker="double-2">
+                  <button class="plan-fragrance-btn" type="button" data-value="ocean-mist" aria-label="Original (2)">
+                    <img class="plan-fragrance-img" src="assets/product-1.svg" alt="Original bottle" loading="lazy" />
+                    <span class="plan-fragrance-name">Original</span>
+                  </button>
+                  <button class="plan-fragrance-btn" type="button" data-value="amber-night" aria-label="Lily (2)">
+                    <img class="plan-fragrance-img" src="assets/product-2.svg" alt="Lily bottle" loading="lazy" />
+                    <span class="plan-fragrance-name">Lily</span>
+                  </button>
+                  <button class="plan-fragrance-btn" type="button" data-value="citrus-bloom" aria-label="Rose (2)">
+                    <img class="plan-fragrance-img" src="assets/product-3.svg" alt="Rose bottle" loading="lazy" />
+                    <span class="plan-fragrance-name">Rose</span>
+                  </button>
+                </div>
+
+                <div class="included-title" style="margin-top: 0.9rem;">What's Included</div>
+                <div class="included-grid">
+                  <div class="included-card">
+                    <div class="included-label">Every 30 Days</div>
+                    <img class="included-img" data-included-for="every-30" src="assets/product-1.svg" alt="" loading="lazy" />
+                  </div>
+                  <div class="included-card">
+                    <div class="included-label">One Time (Free)</div>
+                    <img class="included-img" data-included-for="free" src="assets/product-1.svg" alt="" loading="lazy" />
+                  </div>
+                </div>
+
+                <ul class="double-bullets">
+                  <li>2 bottles every month</li>
+                  <li>Priority support</li>
+                  <li>Exclusive previews</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <a class="cta" id="addToCart" href="https://example.com/cart?fragrance=ocean-mist&purchase=single">Add to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true" hidden>
+      <div class="lightbox-overlay" data-close="true"></div>
+      <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">
+          &#10005;
+        </button>
+
+        <button class="lightbox-arrow left" id="lightboxPrev" type="button" aria-label="Previous image">
+          &#10094;
+        </button>
+        <img id="lightboxImage" src="" alt="" loading="eager" />
+        <button class="lightbox-arrow right" id="lightboxNext" type="button" aria-label="Next image">
+          &#10095;
+        </button>
+      </div>
+    </div>
+
+    <section class="stats-strip" id="stats" aria-label="Percentage section">
+      <div class="container stats-grid">
+        <div class="stat">
+          <div class="counter" data-target="84">0%</div>
+          <div class="stat-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</div>
+        </div>
+        <div class="stat">
+          <div class="counter" data-target="78">0%</div>
+          <div class="stat-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</div>
+        </div>
+        <div class="stat">
+          <div class="counter" data-target="89">0%</div>
+          <div class="stat-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</div>
+        </div>
+        <div class="stat">
+          <div class="counter" data-target="90">0%</div>
+          <div class="stat-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection-section container" id="shop" aria-label="Our Collection">
+      <div class="collection-grid">
+        <div class="collection-left">
+          <h2 class="collection-title">Our Collection</h2>
+          <div class="collection-accordion" id="collectionAccordion" aria-label="Collection accordion">
+            <div class="acc-item" data-acc="1">
+              <button class="acc-btn" type="button" aria-expanded="true">
+                <span class="acc-title">Signature Scents</span>
+                <span class="acc-plus" aria-hidden="true">-</span>
+              </button>
+              <div class="acc-panel">
+                <p class="acc-body">Discover our curated line of signature perfumes, designed to become your daily companion.</p>
+              </div>
+            </div>
+
+            <div class="acc-item" data-acc="2">
+              <button class="acc-btn" type="button" aria-expanded="false">
+                <span class="acc-title">Signature Scents</span>
+                <span class="acc-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-panel" hidden>
+                <p class="acc-body">More details about signature scents go here.</p>
+              </div>
+            </div>
+
+            <div class="acc-item" data-acc="3">
+              <button class="acc-btn" type="button" aria-expanded="false">
+                <span class="acc-title">Signature Scents</span>
+                <span class="acc-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-panel" hidden>
+                <p class="acc-body">Additional information for this option.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="collection-visual" aria-hidden="true">
+          <img class="collection-img" src="assets/collection-visual.png" alt="" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section container" id="about" aria-label="Why GTG section">
+      <h2 class="why-title">Why GTG is the #1 Choice</h2>
+      <table class="why-table" aria-label="Why GTG comparison">
+        <thead>
+          <tr>
+            <th> </th>
+            <th>GTG Single</th>
+            <th>GTG Double</th>
+            <th>One Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Qualities</td>
+            <td class="green-cell">10x</td>
+            <td class="green-cell">4x</td>
+            <td class="muted-cell">10x</td>
+          </tr>
+          <tr>
+            <td>Potency Concentration</td>
+            <td class="icon">✓</td>
+            <td class="icon">✓</td>
+            <td class="icon muted">×</td>
+          </tr>
+          <tr>
+            <td>Longevity</td>
+            <td class="icon">✓</td>
+            <td class="icon">✓</td>
+            <td class="icon muted">×</td>
+          </tr>
+          <tr>
+            <td>Silage</td>
+            <td class="icon">✓</td>
+            <td class="icon">✓</td>
+            <td class="icon muted">×</td>
+          </tr>
+          <tr>
+            <td>Bottle Design Score</td>
+            <td class="icon">✓</td>
+            <td class="icon">✓</td>
+            <td class="icon muted">×</td>
+          </tr>
+          <tr>
+            <td>Blend and Harmony</td>
+            <td class="icon">✓</td>
+            <td class="icon">✓</td>
+            <td class="icon muted">×</td>
+          </tr>
+          <tr>
+            <td>Skin Compatibility</td>
+            <td class="icon">✓</td>
+            <td class="icon">✓</td>
+            <td class="icon muted">×</td>
+          </tr>
+          <tr>
+            <td>Sent Profile</td>
+            <td class="icon">✓</td>
+            <td class="icon">✓</td>
+            <td class="icon muted">×</td>
+          </tr>
+          <tr>
+            <td>Price vs Quality</td>
+            <td class="icon">✓</td>
+            <td class="icon">✓</td>
+            <td class="icon">✓</td>
+          </tr>
+        </tbody>
+      </table>
+      <a class="risk-free" href="#contact">Try it Risk-Free</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">GTG</div>
+        <div class="footer-note"> </div>
+      </div>
+      <div class="footer-links" aria-label="Footer links">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#fragrances">Fragrances</a>
+        <a href="#about">About Us</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-social" aria-label="Social links">
+        <span class="social-item">Facebook</span>
+        <span class="social-item">Instagram</span>
+        <span class="social-item">Twitter</span>
+      </div>
+
+      <div class="footer-newsletter" aria-label="Newsletter signup">
+        <div class="footer-news-title">Join our newsletter to stay up to date on features and releases.</div>
+        <div class="newsletter-row">
+          <input class="email-input" type="email" placeholder="Enter your email" aria-label="Email address" />
+          <button class="subscribe-btn" type="button">Subscribe</button>
+        </div>
+        <div class="privacy-text">
+          By subscribing you agree to with our Privacy Policy and provide consent to receive updates.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
